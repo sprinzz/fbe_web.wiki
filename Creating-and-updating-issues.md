@@ -6,4 +6,6 @@
 * Project to be associated with (if any). Multiple projects can be selected
 * Due dates can be added by creating a new milestone and adding a due date
 
- 
+When an issue has been resolved, include a detailed description of the solution and any relevant documentation in the comments section.
+
+Close the issue. 
